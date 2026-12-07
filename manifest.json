@@ -897,8 +897,8 @@
       "name": "systd",
       "version": "1488",
       "file": "systd-1488.jar",
-      "sha256": "e5118f10e5dc88e2eb632ee7e5a8dc881294ff2394135fb4e724c930f7d15b37",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/6b102592ed6d306831f63c422107ad8a2d6bd3d6/mods/systd-1488.jar"
+      "sha256": "f05d98e336097f9a9211b88e423f05797d967fdd17578b82bda2d7fe6e912a33",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/a75cbe548723db273e9fb5ef169a9701d3e4c785/mods/systd-1488.jar"
     },
     {
       "id": "tracks",
@@ -962,10 +962,10 @@
     {
       "id": "terradivina_winter",
       "name": "TerraDivina Winter",
-      "version": "0.2.28",
-      "file": "terradivina-winter-1.21.1-0.2.28.jar",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/d9c6131b46f371ceb1cf71a26e2e14af51c97749/mods/terradivina-winter-1.21.1-0.2.28.jar",
-      "sha256": "fb26f9b76bc1ab57f88f8b6f3ef6033dc6311c5fa5189ace5e02e84e264bfa2c"
+      "version": "0.2.29",
+      "file": "terradivina-winter-1.21.1-0.2.29.jar",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/a75cbe548723db273e9fb5ef169a9701d3e4c785/mods/terradivina-winter-1.21.1-0.2.29.jar",
+      "sha256": "0297b7c4e8bee732d0708e7ce7a3c9b8b13f349cbcb82dcb173c5d7b3deecf40"
     }
   ],
   "configFiles": [
