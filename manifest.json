@@ -958,6 +958,14 @@
       "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/779382c7a6fb7089a6438652665238b824f19cd4/mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
       "sha256": "6a42b6f01bd96b496e5fcc07d4541bad1a699d9ec8ad58ad40d5dcfe23a7d4c7",
       "iconUrl": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/main/icons/xaeroworldmap.png"
+    },
+    {
+      "id": "terradivina_winter",
+      "name": "TerraDivina Winter",
+      "version": "0.2.28",
+      "file": "terradivina-winter-1.21.1-0.2.28.jar",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/2330570d1b0639bfed99419938fb06fc52af915c/mods/terradivina-winter-1.21.1-0.2.28.jar",
+      "sha256": "08add808ccdec73fcdfe4a4228694afba5caacdcd007ee140297f896e1b417e0"
     }
   ],
   "configFiles": [
