@@ -962,10 +962,10 @@
     {
       "id": "terradivina_winter",
       "name": "TerraDivina Winter",
-      "version": "0.2.29",
-      "file": "terradivina-winter-1.21.1-0.2.29.jar",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/9ed06d6626b5361c7d8d2659d29a543bf5f7e359/mods/terradivina-winter-1.21.1-0.2.29.jar",
-      "sha256": "13f1c5c57cece02cc59bcca30066a7acf0bb9165bba9708bbaa255311312e7f9"
+      "version": "0.2.30",
+      "file": "terradivina-winter-1.21.1-0.2.30.jar",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/b5fe7f74dd340b9ea5d536bebbc45b2a59c951bc/mods/terradivina-winter-1.21.1-0.2.30.jar",
+      "sha256": "d02bcd351a42ee3c24c1929382639e455fd1dd7e505faa0eef3734ab4d4e10d5"
     }
   ],
   "configFiles": [
