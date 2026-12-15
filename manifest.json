@@ -954,10 +954,10 @@
     {
       "id": "terradivina_winter",
       "name": "TerraDivina Winter",
-      "version": "0.2.34",
-      "file": "terradivina-winter-1.21.1-0.2.34.jar",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/a579ad143cfbae355136c7cff2a0408acbf2c77b/mods/terradivina-winter-1.21.1-0.2.34.jar",
-      "sha256": "e7a79ff841978fc44414233d30456f77b182e63f9e5bce0eacc066eda93cf0bc"
+      "version": "0.2.35",
+      "file": "terradivina-winter-1.21.1-0.2.35.jar",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/353fefd887d01562150d8de335ef6471ab56c9e0/mods/terradivina-winter-1.21.1-0.2.35.jar",
+      "sha256": "16bb36dc810a3983d76fc9ac24ba811737d64711217016323c9831ed440f2e8b"
     },
     {
       "id": "foundation",
@@ -1706,15 +1706,7 @@
     "sha256": "c133ef84f993c6d81e6921ad55a52b15e6f89360300f6e1605580ad74d4d66b5",
     "size": 85727501
   },
-  "optionalTools": {
-    "axiom": {
-      "name": "Axiom для администрации",
-      "administratorOnly": true,
-      "archiveUrl": "https://github.com/Clonelis/TerraDivina-Modpack/releases/download/optional-admin-tools-20261029/Axiom-admin-20261029.zip",
-      "sha256": "d00086032a8a7e9ceab08ebf5f9175cb9d6d0e908fc62f880b6bf1bd3a267d6c",
-      "requiresCurrentPack": true
-    }
-  },
+  "optionalTools": {},
   "startup": {
     "path": "config/terradivina/TerraDivina-Startup.jar",
     "loader": "neoforge",
