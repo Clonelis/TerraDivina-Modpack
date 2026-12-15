@@ -954,10 +954,10 @@
     {
       "id": "terradivina_winter",
       "name": "TerraDivina Winter",
-      "version": "0.2.37",
-      "file": "terradivina-winter-1.21.1-0.2.37.jar",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/83285447fc1ab576c0ec861cca1a19a7940c787f/mods/terradivina-winter-1.21.1-0.2.37.jar",
-      "sha256": "eefe33fcfaf90ca6b07b024f8730f1e047bbf9063f45df331112cdf25a8dcc03"
+      "version": "0.2.38",
+      "file": "terradivina-winter-1.21.1-0.2.38.jar",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/a1a18c07384eeee6917a21bdda2b2e477f3ebeea/mods/terradivina-winter-1.21.1-0.2.38.jar",
+      "sha256": "40b0389513913b66d8030c840f8ee90db791d10d5d646869526ef3585e03fe12"
     },
     {
       "id": "foundation",
@@ -966,6 +966,14 @@
       "file": "letsdo-foundation-neoforge-1.1.0.jar",
       "sha256": "d791a82c8dc26e7c9194de82b5fa6d918adbd5cd219e6d962e354df1f0e6ace1",
       "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/letsdo-foundation-neoforge-1.1.0.jar"
+    },
+    {
+      "id": "chunksfadein",
+      "name": "Chunks Fade In",
+      "version": "3.0.30-1.21",
+      "file": "chunksfadein-neoforge-3.0.30-1.21.jar",
+      "url": "https://cdn.modrinth.com/data/JaNmzvA8/versions/QEJbupfX/chunksfadein-neoforge-3.0.30-1.21.jar",
+      "sha256": "e1513352aacdca26ce256faa843ad8bb9b2b6fb8649b9403399869d23036bdd1"
     }
   ],
   "configFiles": [
@@ -1681,6 +1689,12 @@
       "path": "config/terradivina/TerraDivina-Startup.jar",
       "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/6cc448a07c3aa165bff3ac6fe1989e0932863a21/config/terradivina/TerraDivina-Startup.jar",
       "sha256": "a839e9c4f1128a69d78dc0e329dc04dbdfc2ff079955c71b3731209c69a9d143",
+      "overwrite": true
+    },
+    {
+      "path": "config/chunksfadein.properties",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/a1a18c07384eeee6917a21bdda2b2e477f3ebeea/config/chunksfadein.properties",
+      "sha256": "f8f32b748565ecdec84d5159901776c6b871ee46230eef2944c16f4754ecc732",
       "overwrite": true
     }
   ],
