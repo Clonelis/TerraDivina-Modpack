@@ -36,10 +36,10 @@
     {
       "id": "createcasing",
       "name": "Create Encased",
-      "version": "1.21.1-1.10.1",
-      "file": "Create Encased-1.21.1-1.10.1.jar",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/779382c7a6fb7089a6438652665238b824f19cd4/mods/Create%20Encased-1.21.1-1.10.1.jar",
-      "sha256": "27403e1daf1becf60d92ae798d525a4b1f91b54f7ca42efadd0fa060e5454652",
+      "version": "1.21.1-1.10.1-fix1",
+      "file": "Create Encased-1.21.1-1.10.1-fix1.jar",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/Create%20Encased-1.21.1-1.10.1-fix1.jar",
+      "sha256": "4dc71dd8620465d89b9914761c5d133e246d1eeadd8d648cba53e094982f0f28",
       "iconUrl": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/main/icons/createcasing.png"
     },
     {
@@ -104,10 +104,10 @@
     {
       "id": "vsfluidlink",
       "name": "VS Sable Hose Connectors",
-      "version": "0.2.2",
-      "file": "VS-Sable-HoseConnectors-0.2.2-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/779382c7a6fb7089a6438652665238b824f19cd4/mods/VS-Sable-HoseConnectors-0.2.2-1.21.1.jar",
-      "sha256": "3c856ad8357157749e9ac3f2a3ae9c75113db146af3c510eef5794a17239b758",
+      "version": "0.2.3",
+      "file": "VS-Sable-HoseConnectors-0.2.3-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/VS-Sable-HoseConnectors-0.2.3-1.21.1.jar",
+      "sha256": "bacc15e244417413b54153efbf27c8b68037df7d92318574dc083c73287384bc",
       "iconUrl": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/main/icons/vsfluidlink.png"
     },
     {
@@ -204,10 +204,10 @@
     {
       "id": "cloth_config",
       "name": "Cloth Config v15 API",
-      "version": "15.0.140",
-      "file": "cloth-config-15.0.140-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/59cd3ef931d2dfbbee7f8d3bfaefc908eb0778a9/mods/cloth-config-15.0.140-neoforge.jar",
-      "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
+      "version": "15.0.166+neoforge",
+      "file": "cloth-config-15.0.166-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/cloth-config-15.0.166-neoforge.jar",
+      "sha256": "a9e5a11956b9e1600a7a11565987e2903cf20ef1208554c2daf8e6bba73c130f",
       "iconUrl": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/main/icons/cloth_config.png",
       "pageUrl": "https://www.curseforge.com/minecraft/mc-mods/cloth-config-forge/"
     },
@@ -362,10 +362,10 @@
     {
       "id": "create_connected",
       "name": "Create: Connected",
-      "version": "1.3.3-mc1.21.1",
-      "file": "create_connected-1.3.3-mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/779382c7a6fb7089a6438652665238b824f19cd4/mods/create_connected-1.3.3-mc1.21.1.jar",
-      "sha256": "0c5eb9ffb5c8d71e6e2a39023feb85c51adfb10d38949bc47c4abbd53b351a4f",
+      "version": "1.3.4-mc1.21.1",
+      "file": "create_connected-1.3.4-mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/create_connected-1.3.4-mc1.21.1.jar",
+      "sha256": "3b270005503a0bad5912d20e58414e1e627cc394bb0bf34f9dd07c4bc2116ffe",
       "iconUrl": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/main/icons/create_connected.png",
       "pageUrl": "https://github.com/hlysine/create_connected"
     },
@@ -448,10 +448,10 @@
     {
       "id": "createdieselgenerators",
       "name": "Create Diesel Generators",
-      "version": "1.21.1-1.3.15",
-      "file": "createdieselgenerators-1.21.1-1.3.15.jar",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/59cd3ef931d2dfbbee7f8d3bfaefc908eb0778a9/mods/createdieselgenerators-1.21.1-1.3.15.jar",
-      "sha256": "56ef1d574278fc311f1ffa223dbd613077b899354a18d01ae8dca2578a4e2990",
+      "version": "1.21.1-1.3.16",
+      "file": "createdieselgenerators-1.21.1-1.3.16.jar",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/createdieselgenerators-1.21.1-1.3.16.jar",
+      "sha256": "e04eba6ea9b959f0e8fdfe2aeceafd445ccd777a0a0e5aacd011123d49cdffcd",
       "iconUrl": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/main/icons/createdieselgenerators.png"
     },
     {
@@ -488,10 +488,10 @@
     {
       "id": "entityculling",
       "name": "EntityCulling",
-      "version": "1.12.1",
-      "file": "entityculling-neoforge-1.12.1-mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/779382c7a6fb7089a6438652665238b824f19cd4/mods/entityculling-neoforge-1.12.1-mc1.21.1.jar",
-      "sha256": "8867487645142a01b5a6de3f7b984af8d0c516daa9a7aa83c4f6916adccd4eca",
+      "version": "1.12.3",
+      "file": "entityculling-neoforge-1.12.3-mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+      "sha256": "a56939ac00f863e561c6e366561ccab75c30456ec35d15ecf754e5a6fa9571c4",
       "iconUrl": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/main/icons/entityculling.png",
       "pageUrl": "https://modrinth.com/mod/entityculling"
     },
@@ -517,20 +517,20 @@
     {
       "id": "fusion",
       "name": "Fusion",
-      "version": "1.3.16-neoforge-mc1.21.1",
-      "file": "fusion-1.3.16-neoforge-mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/779382c7a6fb7089a6438652665238b824f19cd4/mods/fusion-1.3.16-neoforge-mc1.21.1.jar",
-      "sha256": "29920a6838f4f942947d208349480d7f5737f9fac6411c6eac5f3e824a438048",
+      "version": "1.3.17-neoforge-mc1.21.1",
+      "file": "fusion-1.3.17-neoforge-mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/fusion-1.3.17-neoforge-mc1.21.1.jar",
+      "sha256": "8038ec768a3695873d0fc1c1cf9ca008dbc5d9581a8d77b3a1cd708c767dc89a",
       "iconUrl": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/main/icons/fusion.png",
       "pageUrl": "https://www.curseforge.com/minecraft/mc-mods/fusion-connected-textures"
     },
     {
       "id": "geckolib",
       "name": "GeckoLib 4",
-      "version": "4.9.3",
-      "file": "geckolib-neoforge-1.21.1-4.9.3.jar",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/779382c7a6fb7089a6438652665238b824f19cd4/mods/geckolib-neoforge-1.21.1-4.9.3.jar",
-      "sha256": "20a1995e4074f387ff549e2c57ea79dd7d41ee83c6afb9dd6a6e840e592d1c47",
+      "version": "4.9.6",
+      "file": "geckolib-neoforge-1.21.1-4.9.6.jar",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "sha256": "f1d8bb6beb736d566e1ef5f9cf53ffe32d820668c79ca4599c856c61f4aed9ee",
       "iconUrl": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/main/icons/geckolib.png"
     },
     {
@@ -574,10 +574,10 @@
     {
       "id": "kotlinforforge",
       "name": "Kotlin for Forge",
-      "version": "5.12.0",
-      "file": "kotlinforforge-5.12.0-all.jar",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/59cd3ef931d2dfbbee7f8d3bfaefc908eb0778a9/mods/kotlinforforge-5.12.0-all.jar",
-      "sha256": "2785a4dd6de5c6c56065fd8eb789c82771bd2ee773c30794c23160a3b2c39139",
+      "version": "5.13.0",
+      "file": "kotlinforforge-5.13.0-all.jar",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/kotlinforforge-5.13.0-all.jar",
+      "sha256": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de",
       "library": true,
       "modrinth": "ordsPcFz",
       "pageUrl": "https://modrinth.com/mod/kotlin-for-forge",
@@ -606,19 +606,19 @@
     {
       "id": "brewery",
       "name": "[Let's Do] Brewery",
-      "version": "2.1.13",
-      "file": "letsdo-brewery-neoforge-2.1.13.jar",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/779382c7a6fb7089a6438652665238b824f19cd4/mods/letsdo-brewery-neoforge-2.1.13.jar",
-      "sha256": "86f19a428fd37fc4c6831dc940f401b178238c51f86a95da7809cc928c24df8b",
+      "version": "2.1.15",
+      "file": "letsdo-brewery-neoforge-2.1.15.jar",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/letsdo-brewery-neoforge-2.1.15.jar",
+      "sha256": "cb88db393f4077d5749f3ae41a9e9893afd2d571c5741384de6f810fd72120c0",
       "iconUrl": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/main/icons/brewery.png"
     },
     {
       "id": "farm_and_charm",
       "name": "[Let's Do] Farm & Charm",
-      "version": "1.1.29",
-      "file": "letsdo-farm_and_charm-neoforge-1.1.29.jar",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/779382c7a6fb7089a6438652665238b824f19cd4/mods/letsdo-farm_and_charm-neoforge-1.1.29.jar",
-      "sha256": "cf5e8db36245a2d0644df364151b2b19494b4620a1b82d9e3d20eb62c1253f5f",
+      "version": "1.1.31",
+      "file": "letsdo-farm_and_charm-neoforge-1.1.31.jar",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/letsdo-farm_and_charm-neoforge-1.1.31.jar",
+      "sha256": "69a101a24a4bf1230197bda31ad179b25c09a49968b680f7b6ec381fa3b0b7e8",
       "iconUrl": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/main/icons/farm_and_charm.png"
     },
     {
@@ -662,22 +662,22 @@
     {
       "id": "modernfix",
       "name": "ModernFix",
-      "version": "5.27.27+mc1.21.1",
-      "file": "modernfix-neoforge-5.27.27+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/779382c7a6fb7089a6438652665238b824f19cd4/mods/modernfix-neoforge-5.27.27%2Bmc1.21.1.jar",
-      "sha256": "7010aae2e837122fe8dabd5932358e2ba334fcbc62ca6530cb1cb00402d2c63b",
+      "version": "5.28.0+mc1.21.1",
+      "file": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar",
+      "sha256": "a2a6c96a5b56a1ab329a6dab1b1ae84eb73942df394201bb53f3904b061d153a",
       "pageUrl": "https://modrinth.com/mod/modernfix",
       "iconUrl": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/main/icons/modernfix.png"
     },
     {
       "id": "moonlight",
       "name": "Moonlight Lib",
-      "version": "1.21.1-3.8.3",
-      "file": "moonlight-1.21.1-3.8.3-neoforge.jar",
-      "sha256": "d487a1101ab90998f5b4a2bceca42789e85a45c25700556de49fb9a2d2a11bd0",
+      "version": "1.21.1-3.9.6",
+      "file": "moonlight-1.21.1-3.9.6-neoforge.jar",
+      "sha256": "3cb653f1ff215ab01baedd55cf372c42b5b56a8118ea1d1c7b0d3d0ebb0e3683",
       "iconUrl": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/main/icons/moonlight.png",
       "pageUrl": "https://www.curseforge.com/minecraft/mc-mods/selene",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/779382c7a6fb7089a6438652665238b824f19cd4/mods/moonlight-1.21.1-3.8.3-neoforge.jar"
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/moonlight-1.21.1-3.9.6-neoforge.jar"
     },
     {
       "id": "moreculling",
@@ -802,14 +802,6 @@
       "iconUrl": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/main/icons/sable_xaero_bridge.png"
     },
     {
-      "id": "sandshark",
-      "name": "Sand Shark",
-      "version": "1.0.0",
-      "file": "sandshark-neoforge-1.0.1.jar",
-      "sha256": "444ddc7e56b158e2724759c2eb22d0ba6c05fe5d702e9d7b58f44283d148e690",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/f25c20f0dbb9c323d68e353906df85c823ad79df/mods/sandshark-neoforge-1.0.1.jar"
-    },
-    {
       "id": "sodium",
       "name": "Sodium",
       "version": "mc1.21.1-0.8.13-neoforge",
@@ -856,21 +848,21 @@
     {
       "id": "supermartijn642corelib",
       "name": "SuperMartijn642's Core Lib",
-      "version": "1.1.26a-neoforge-mc1.21",
-      "file": "supermartijn642corelib-1.1.26a-neoforge-mc1.21.jar",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/779382c7a6fb7089a6438652665238b824f19cd4/mods/supermartijn642corelib-1.1.26a-neoforge-mc1.21.jar",
-      "sha256": "f7e032e74ab404062e2fa2fe224ba97e29b8f618ffbbdcf4cecb01076b3a41b6",
+      "version": "1.1.28-neoforge-mc1.21",
+      "file": "supermartijn642corelib-1.1.28-neoforge-mc1.21.jar",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/supermartijn642corelib-1.1.28-neoforge-mc1.21.jar",
+      "sha256": "1a57d3e480ac568f86d5259d9967009f045e8eedcdcec4f4377352166793ceef",
       "iconUrl": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/main/icons/supermartijn642corelib.png",
       "pageUrl": "https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-core-lib"
     },
     {
       "id": "supplementaries",
       "name": "Supplementaries",
-      "version": "1.21.1-4.1.1",
-      "file": "supplementaries-1.21.1-4.1.1-neoforge.jar",
-      "sha256": "84c06d5ab1a5dc205f62b489d0914f23808633b39b6ac94f9c3e3ba0c2e2f265",
+      "version": "1.21.1-4.1.6",
+      "file": "supplementaries-1.21.1-4.1.6-neoforge.jar",
+      "sha256": "8b6072a4861e17107d05cf222798a29b14d3651b8ec123471005b490d01f6d7b",
       "pageUrl": "https://www.curseforge.com/minecraft/mc-mods/supplementaries",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/779382c7a6fb7089a6438652665238b824f19cd4/mods/supplementaries-1.21.1-4.1.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/supplementaries-1.21.1-4.1.6-neoforge.jar",
       "iconUrl": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/main/icons/supplementaries.png"
     },
     {
@@ -897,8 +889,8 @@
       "name": "systd",
       "version": "1488",
       "file": "systd-1488.jar",
-      "sha256": "f05d98e336097f9a9211b88e423f05797d967fdd17578b82bda2d7fe6e912a33",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/9ed06d6626b5361c7d8d2659d29a543bf5f7e359/mods/systd-1488.jar"
+      "sha256": "9fdf51580dbcd18a8289c775b441b3deb546aa7af612da3881a2598ded061460",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/systd-1488.jar"
     },
     {
       "id": "tracks",
@@ -924,10 +916,10 @@
     {
       "id": "vivecraft",
       "name": "Vivecraft",
-      "version": "1.21.1-1.3.15",
-      "file": "vivecraft-1.21.1-1.3.15-neoforge.jar",
-      "sha256": "bc9b93c76d4dce2ab6cf4ed250440c84ea2498537a3ba3a146e09aa83ad40ed4",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/cbdeaedb5de356c057311656f3f54dd2b6adc57e/mods/vivecraft-1.21.1-1.3.15-neoforge.jar",
+      "version": "1.21.1-1.3.19-neoforge",
+      "file": "vivecraft-1.21.1-1.3.19-neoforge.jar",
+      "sha256": "9028c7ab97a29178cc66ce00427def7eb0d65c604fc890a0a11cd9720cccd109",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/vivecraft-1.21.1-1.3.19-neoforge.jar",
       "iconUrl": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/cbdeaedb5de356c057311656f3f54dd2b6adc57e/icons/vivecraft.png",
       "pageUrl": "https://modrinth.com/mod/vivecraft"
     },
@@ -962,10 +954,18 @@
     {
       "id": "terradivina_winter",
       "name": "TerraDivina Winter",
-      "version": "0.2.30",
-      "file": "terradivina-winter-1.21.1-0.2.30.jar",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/b5fe7f74dd340b9ea5d536bebbc45b2a59c951bc/mods/terradivina-winter-1.21.1-0.2.30.jar",
-      "sha256": "d02bcd351a42ee3c24c1929382639e455fd1dd7e505faa0eef3734ab4d4e10d5"
+      "version": "0.2.31",
+      "file": "terradivina-winter-1.21.1-0.2.31.jar",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/terradivina-winter-1.21.1-0.2.31.jar",
+      "sha256": "8af9f4ced5b70d7f29633f5937b29627aacc5f0ca08cf47fc0139b3ae7587120"
+    },
+    {
+      "id": "foundation",
+      "name": "[Let's Do] Foundation",
+      "version": "1.1.0",
+      "file": "letsdo-foundation-neoforge-1.1.0.jar",
+      "sha256": "d791a82c8dc26e7c9194de82b5fa6d918adbd5cd219e6d962e354df1f0e6ace1",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/letsdo-foundation-neoforge-1.1.0.jar"
     }
   ],
   "configFiles": [
