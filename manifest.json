@@ -1707,7 +1707,7 @@
       "blur": 3
     },
     "statistics": {
-      "url": "https://185.9.145.92:22032/v1/public/leaderboard",
+      "url": "https://45.92.176.225:22007/v1/public/leaderboard",
       "tlsSha256": "396df07e5143e221ca80fb63a5d0306bbbb2202b326511081330a4f51815391c"
     }
   },
