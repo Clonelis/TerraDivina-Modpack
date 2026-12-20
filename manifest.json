@@ -998,17 +998,6 @@
       "iconUrl": "https://cdn.modrinth.com/data/vETxChiy/8a0525ad1b8313cea130cc6b9a0d2cc2f575d658_96.webp"
     },
     {
-      "id": "vinurl",
-      "name": "VinURL",
-      "version": "2.6.0+1.21.1-neoforge",
-      "file": "vinurl-2.6.0+mc1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/5PsMUIsq/versions/VPrh5CCo/vinurl-2.6.0%2Bmc1.21.1.jar",
-      "sha256": "5a99a9747b2121b77e9ae3a44157292cb260781184b981b98345a6a2aae95bf1",
-      "modrinth": "5PsMUIsq",
-      "pageUrl": "https://modrinth.com/mod/vinurl",
-      "iconUrl": "https://cdn.modrinth.com/data/5PsMUIsq/bffa8784b1a2acc4783577d7e1dde5d06cada131_96.webp"
-    },
-    {
       "id": "cicada",
       "name": "CICADA",
       "version": "0.14.3+1.21-1.21.1",
@@ -1024,8 +1013,8 @@
       "name": "systd UI",
       "version": "1488",
       "file": "systd-ui-1488.jar",
-      "sha256": "94be7f6c18486925e06dc4fcd78edb6f3e8ff75868527b293e93b4a76174f4fa",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/ff2ff5bda30f1b7794f560925f12acf002f09402/mods/systd-ui-1488.jar"
+      "sha256": "758f74183d86a397b5f964894799a345f33ee7362c50b248334c7ec53f0d4c5f",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/e81d8887ed3c34ab118eb3a066cc1a743dbe25d4/mods/systd-ui-1488.jar"
     }
   ],
   "configFiles": [
