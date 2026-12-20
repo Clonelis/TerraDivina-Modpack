@@ -1018,6 +1018,14 @@
       "modrinth": "IwCkru1D",
       "pageUrl": "https://modrinth.com/mod/cicada",
       "iconUrl": "https://cdn.modrinth.com/data/IwCkru1D/53eee5642c7c426729b8313628b83f8513322484.png"
+    },
+    {
+      "id": "systd_ui",
+      "name": "systd UI",
+      "version": "1488",
+      "file": "systd-ui-1488.jar",
+      "sha256": "9f097514b300b08c0880b664a1b006c1bd64600c43e9e367b9323112de00f835",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/04334405d3d213e251ad2a833229e9d1716a2458/mods/systd-ui-1488.jar"
     }
   ],
   "configFiles": [
