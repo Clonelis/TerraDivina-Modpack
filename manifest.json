@@ -889,8 +889,8 @@
       "name": "systd",
       "version": "1488",
       "file": "systd-1488.jar",
-      "sha256": "9fdf51580dbcd18a8289c775b441b3deb546aa7af612da3881a2598ded061460",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/5c97c5d6783493db69c3221b02bc5bbddf8073d2/mods/systd-1488.jar"
+      "sha256": "4111e910c5acfba70a40738cbbd7d1d1d7d44631af60aed318ce939f1976ec56",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/0d06338eb1a921d022fcf5cd44dedd5dfc9c1be3/mods/systd-1488.jar"
     },
     {
       "id": "tracks",
@@ -977,6 +977,12 @@
     }
   ],
   "configFiles": [
+    {
+      "path": "shaderpacks/systd-1488.zip",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/0d06338eb1a921d022fcf5cd44dedd5dfc9c1be3/shaderpacks/systd-1488.zip",
+      "sha256": "f34e536bb0124d8fb9c2979ec1020c29f4927ead18f0299f6c33aaec19de4d4d",
+      "overwrite": true
+    },
     {
       "path": "config/MouseTweaks.cfg",
       "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/main/config/MouseTweaks.cfg",
