@@ -1013,8 +1013,8 @@
       "name": "systd UI",
       "version": "1488",
       "file": "systd-ui-1488.jar",
-      "sha256": "758f74183d86a397b5f964894799a345f33ee7362c50b248334c7ec53f0d4c5f",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/e81d8887ed3c34ab118eb3a066cc1a743dbe25d4/mods/systd-ui-1488.jar"
+      "sha256": "259c68d0dcab9bd18d4affc8be5e121e06a5db4cbe6cd104b3a24b7ee33d7223",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/2a49ece7a85af995ccf4f665fd1e35394efa64f2/mods/systd-ui-1488.jar"
     }
   ],
   "configFiles": [
