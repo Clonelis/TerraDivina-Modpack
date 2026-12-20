@@ -889,8 +889,8 @@
       "name": "systd",
       "version": "1488",
       "file": "systd-1488.jar",
-      "sha256": "cf89a45824718131176966ed477651c2f4fe9e024164099bc1601738d56e9ca4",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/c2c71e58da1e08ab5962308ca39cb1465dddcf35/mods/systd-1488.jar"
+      "sha256": "f0f4059b88da7e84598d3fc113fecb93db9eb65bfc81cd95474fd0bc0f4d145a",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/2970d27798b380a2848958775c4c6d0fbd72c0b5/mods/systd-1488.jar"
     },
     {
       "id": "tracks",
@@ -1020,8 +1020,8 @@
   "configFiles": [
     {
       "path": "shaderpacks/systd-1488.zip",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/dd4b7e87668c1c12f8f21299cff609419cc9b763/shaderpacks/systd-1488.zip",
-      "sha256": "0d881404c1dc7e282550c1e0e9ac0b7b442ad25a5abcb63ede359bfeb9d3014f",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/2970d27798b380a2848958775c4c6d0fbd72c0b5/shaderpacks/systd-1488.zip",
+      "sha256": "73cb064588661e6b9ddf26c0965cb286ef0e7f72b7133e27e6659af902d8e763",
       "overwrite": true
     },
     {
