@@ -889,8 +889,8 @@
       "name": "systd",
       "version": "1488",
       "file": "systd-1488.jar",
-      "sha256": "6ecec578440e5a4294a8c9721305f42500c7e74a9397d5edd68b9d67d885f4b9",
-      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/dd4b7e87668c1c12f8f21299cff609419cc9b763/mods/systd-1488.jar"
+      "sha256": "cf89a45824718131176966ed477651c2f4fe9e024164099bc1601738d56e9ca4",
+      "url": "https://raw.githubusercontent.com/Clonelis/TerraDivina-Modpack/c2c71e58da1e08ab5962308ca39cb1465dddcf35/mods/systd-1488.jar"
     },
     {
       "id": "tracks",
@@ -985,6 +985,39 @@
       "modrinth": "h1E7sQNL",
       "pageUrl": "https://www.curseforge.com/minecraft/mc-mods/custom-player-models",
       "iconUrl": "https://cdn.modrinth.com/data/h1E7sQNL/e9535e89447a025e014f9a319d752861982f97fa_96.webp"
+    },
+    {
+      "id": "headpats",
+      "name": "Headpat a Friend!",
+      "version": "1.0.6+1.21.1",
+      "file": "headpats-1.0.6+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/vETxChiy/versions/s4qXNcqK/headpats-1.0.6%2B1.21.1.jar",
+      "sha256": "d5752de8891c12684343c2300370ec204deb47872a1ebca963e8e3b9b10dea3b",
+      "modrinth": "vETxChiy",
+      "pageUrl": "https://modrinth.com/mod/headpat",
+      "iconUrl": "https://cdn.modrinth.com/data/vETxChiy/8a0525ad1b8313cea130cc6b9a0d2cc2f575d658_96.webp"
+    },
+    {
+      "id": "vinurl",
+      "name": "VinURL",
+      "version": "2.6.0+1.21.1-neoforge",
+      "file": "vinurl-2.6.0+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/5PsMUIsq/versions/VPrh5CCo/vinurl-2.6.0%2Bmc1.21.1.jar",
+      "sha256": "5a99a9747b2121b77e9ae3a44157292cb260781184b981b98345a6a2aae95bf1",
+      "modrinth": "5PsMUIsq",
+      "pageUrl": "https://modrinth.com/mod/vinurl",
+      "iconUrl": "https://cdn.modrinth.com/data/5PsMUIsq/bffa8784b1a2acc4783577d7e1dde5d06cada131_96.webp"
+    },
+    {
+      "id": "cicada",
+      "name": "CICADA",
+      "version": "0.14.3+1.21-1.21.1",
+      "file": "cicada-lib-0.14.3+1.21-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/IwCkru1D/versions/ulZDYpW0/cicada-lib-0.14.3%2B1.21-1.21.1.jar",
+      "sha256": "8fe9f00c3af0703266ee843e9a8e6dc23972ed4c2bfc5a0f5cb1fef6ab4bd280",
+      "modrinth": "IwCkru1D",
+      "pageUrl": "https://modrinth.com/mod/cicada",
+      "iconUrl": "https://cdn.modrinth.com/data/IwCkru1D/53eee5642c7c426729b8313628b83f8513322484.png"
     }
   ],
   "configFiles": [
